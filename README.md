@@ -2,7 +2,7 @@
 <h3 align="center">🚀 Full-Stack Web & Mobile Developer</h3>
 
 <p align="center">
-  📍 France &nbsp;•&nbsp; 🅰️ Angular &nbsp;•&nbsp; ⚙️ NestJS &nbsp;•&nbsp; 📱 Mobile Apps
+  📍 France &nbsp;•&nbsp; 🅰️ Angular &nbsp;•&nbsp; 📱 Mobile Apps
 </p>
 
 ---
