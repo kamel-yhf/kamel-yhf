@@ -7,14 +7,14 @@
 
 ---
 
-## 🧠 About Me
+## 👨🏻‍💻 About Me
 
 💡 Passionate developer focused on building **modern, scalable and high-performance applications**.
 
 I specialize in **Angular ecosystems and cross-platform mobile development**, with a strong interest in **clean architecture, performance optimization and user experience**.
 
 - 🅰️ Advanced experience with **Angular (architecture, performance, best practices)**
-- 📱 Mobile development using **Ionic (iOS & Android)**
+- 📱 Mobile development using **Ionic Capacitor (iOS & Android)**
 - ⚙️ Backend development with **Node.js & NestJS**
 - 🎯 Focus on **clean code, maintainability and great UX**
 
